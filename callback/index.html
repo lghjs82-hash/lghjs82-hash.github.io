@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>S3XY Bridge · Tesla OAuth</title>
+  <style>
+    body { background:#04060A; color:#F8FAFC; font-family:-apple-system,sans-serif; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; text-align:center; }
+    .card { background:#10141D; border:1px solid rgba(255,255,255,.1); border-radius:20px; padding:28px 24px; max-width:340px; }
+    a { display:inline-block; margin-top:16px; padding:12px 20px; background:#34D399; color:#04060A; border-radius:12px; font-weight:700; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3>S3XY Bridge로 돌아가는 중...</h3>
+    <p style="color:#8E98A8;font-size:14px;">자동으로 앱이 열리지 않으면 아래 버튼을 눌러주세요.</p>
+    <a id="openBtn" href="s3xybridge://oauth">S3XY Bridge 열기</a>
+  </div>
+  <script>
+    (function () {
+      var target = "s3xybridge://oauth" + window.location.search;
+      document.getElementById("openBtn").href = target;
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
